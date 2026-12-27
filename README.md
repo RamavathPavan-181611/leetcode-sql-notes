@@ -38,7 +38,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 
 | Bucket                                                                  | Solved     |
 | :---------------------------------------------------------------------- | :--------- |
-| [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 0 / 9      |
+| [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 2 / 9      |
 | [`02-joins-self-joins`](#02-joins-self-joins)                           | 1 / 12     |
 | [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 0 / 20     |
 | [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8      |
@@ -47,21 +47,21 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | [`07-strings-set-operations`](#07-strings-set-operations)               | 0 / 10     |
 | [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 0 / 2      |
 | [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5      |
-| **Total**                                                               | **3 / 77** |
+| **Total**                                                               | **4 / 77** |
 
 ### 01-filtering-nulls-conditional
 
-|    # | Problem (LeetCode)                                                                                | Difficulty | Solution                                  |
-| ---: | :------------------------------------------------------------------------------------------------ | :--------- | :---------------------------------------- |
-|  584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/)                     | Easy       | ⬜ `0584-find-customer-referee`           |
-|  595 | [Big Countries](https://leetcode.com/problems/big-countries/)                                     | Easy       | ⬜ `0595-big-countries`                   |
-|  608 | [Tree Node](https://leetcode.com/problems/tree-node/)                                             | Medium     | ⬜ `0608-tree-node`                       |
-|  610 | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/)                           | Easy       | ⬜ `0610-triangle-judgement`              |
-|  620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/)                             | Easy       | ⬜ `0620-not-boring-movies`               |
-|  626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/)                                   | Medium     | ⬜ `0626-exchange-seats`                  |
-| 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/)                                 | Easy       | ⬜ `1148-article-views-i`                 |
-| 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy       | ⬜ `1757-recyclable-and-low-fat-products` |
-| 1873 | [Calculate Special Bonus](https://leetcode.com/problems/calculate-special-bonus/)                 | Easy       | ⬜ `1873-calculate-special-bonus`         |
+|    # | Problem (LeetCode)                                                                                | Difficulty | Solution                                                               |
+| ---: | :------------------------------------------------------------------------------------------------ | :--------- | :--------------------------------------------------------------------- |
+|  584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/)                     | Easy       | [✅ Open](./01-filtering-nulls-conditional/584-find-customer-referee/) |
+|  595 | [Big Countries](https://leetcode.com/problems/big-countries/)                                     | Easy       | [✅ Open](./01-filtering-nulls-conditional/595-big-countries/)         |
+|  608 | [Tree Node](https://leetcode.com/problems/tree-node/)                                             | Medium     | ⬜ `0608-tree-node`                                                    |
+|  610 | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/)                           | Easy       | ⬜ `0610-triangle-judgement`                                           |
+|  620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/)                             | Easy       | ⬜ `0620-not-boring-movies`                                            |
+|  626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/)                                   | Medium     | ⬜ `0626-exchange-seats`                                               |
+| 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/)                                 | Easy       | ⬜ `1148-article-views-i`                                              |
+| 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy       | ⬜ `1757-recyclable-and-low-fat-products`                              |
+| 1873 | [Calculate Special Bonus](https://leetcode.com/problems/calculate-special-bonus/)                 | Easy       | ⬜ `1873-calculate-special-bonus`                                      |
 
 [⬆ Back to index](#problem-index)
 
