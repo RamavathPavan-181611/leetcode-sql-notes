@@ -36,18 +36,18 @@ A personal revision repository for **accepted MySQL solutions** from LeetCode, p
 
 Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77 problems). Click a problem name to open it on LeetCode, or **Open** to jump to the solution folder. ⬜ shows the folder name to use once solved.
 
-| Bucket                                                                  | Solved     |
-| :---------------------------------------------------------------------- | :--------- |
-| [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 3 / 9      |
-| [`02-joins-self-joins`](#02-joins-self-joins)                           | 1 / 12     |
-| [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 1 / 20     |
-| [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8      |
-| [`05-window-functions`](#05-window-functions)                           | 1 / 6      |
-| [`06-date-time-logic`](#06-date-time-logic)                             | 1 / 5      |
-| [`07-strings-set-operations`](#07-strings-set-operations)               | 1 / 10     |
-| [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 0 / 2      |
-| [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5      |
-| **Total**                                                               | **9 / 77** |
+| Bucket                                                                  | Solved      |
+| :---------------------------------------------------------------------- | :---------- |
+| [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 3 / 9       |
+| [`02-joins-self-joins`](#02-joins-self-joins)                           | 1 / 12      |
+| [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 1 / 20      |
+| [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8       |
+| [`05-window-functions`](#05-window-functions)                           | 1 / 6       |
+| [`06-date-time-logic`](#06-date-time-logic)                             | 1 / 5       |
+| [`07-strings-set-operations`](#07-strings-set-operations)               | 1 / 10      |
+| [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 1 / 2       |
+| [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5       |
+| **Total**                                                               | **10 / 77** |
 
 ### 01-filtering-nulls-conditional
 
@@ -170,10 +170,10 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 
 ### 08-dml-data-hygiene
 
-|   # | Problem (LeetCode)                                                                | Difficulty | Solution                          |
-| --: | :-------------------------------------------------------------------------------- | :--------- | :-------------------------------- |
-| 196 | [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy       | ⬜ `0196-delete-duplicate-emails` |
-| 627 | [Swap Sex of Employees](https://leetcode.com/problems/swap-sex-of-employees/)     | Easy       | ⬜ `0627-swap-sex-of-employees`   |
+|   # | Problem (LeetCode)                                                                | Difficulty | Solution                                                      |
+| --: | :-------------------------------------------------------------------------------- | :--------- | :------------------------------------------------------------ |
+| 196 | [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy       | [✅ Open](./08-dml-data-hygiene/196-delete-duplicate-emails/) |
+| 627 | [Swap Sex of Employees](https://leetcode.com/problems/swap-sex-of-employees/)     | Easy       | ⬜ `0627-swap-sex-of-employees`                               |
 
 [⬆ Back to index](#problem-index)
 
