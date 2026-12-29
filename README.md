@@ -43,11 +43,11 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 1 / 20     |
 | [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8      |
 | [`05-window-functions`](#05-window-functions)                           | 1 / 6      |
-| [`06-date-time-logic`](#06-date-time-logic)                             | 0 / 5      |
+| [`06-date-time-logic`](#06-date-time-logic)                             | 1 / 5      |
 | [`07-strings-set-operations`](#07-strings-set-operations)               | 0 / 10     |
 | [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 0 / 2      |
 | [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5      |
-| **Total**                                                               | **7 / 77** |
+| **Total**                                                               | **8 / 77** |
 
 ### 01-filtering-nulls-conditional
 
@@ -141,13 +141,13 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 
 ### 06-date-time-logic
 
-|    # | Problem (LeetCode)                                                                                            | Difficulty | Solution                                        |
-| ---: | :------------------------------------------------------------------------------------------------------------ | :--------- | :---------------------------------------------- |
-|  197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/)                                       | Easy       | ⬜ `0197-rising-temperature`                    |
-| 1141 | [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/)   | Easy       | ⬜ `1141-user-activity-for-the-past-30-days-i`  |
-| 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/)                               | Medium     | ⬜ `1193-monthly-transactions-i`                |
-| 1327 | [List the Products Ordered in a Period](https://leetcode.com/problems/list-the-products-ordered-in-a-period/) | Easy       | ⬜ `1327-list-the-products-ordered-in-a-period` |
-| 1890 | [The Latest Login in 2020](https://leetcode.com/problems/the-latest-login-in-2020/)                           | Easy       | ⬜ `1890-the-latest-login-in-2020`              |
+|    # | Problem (LeetCode)                                                                                            | Difficulty | Solution                                                |
+| ---: | :------------------------------------------------------------------------------------------------------------ | :--------- | :------------------------------------------------------ |
+|  197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/)                                       | Easy       | [✅ Open](./06-date-time-logic/197-rising-temperature/) |
+| 1141 | [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/)   | Easy       | ⬜ `1141-user-activity-for-the-past-30-days-i`          |
+| 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/)                               | Medium     | ⬜ `1193-monthly-transactions-i`                        |
+| 1327 | [List the Products Ordered in a Period](https://leetcode.com/problems/list-the-products-ordered-in-a-period/) | Easy       | ⬜ `1327-list-the-products-ordered-in-a-period`         |
+| 1890 | [The Latest Login in 2020](https://leetcode.com/problems/the-latest-login-in-2020/)                           | Easy       | ⬜ `1890-the-latest-login-in-2020`                      |
 
 [⬆ Back to index](#problem-index)
 
