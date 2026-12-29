@@ -44,10 +44,10 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8      |
 | [`05-window-functions`](#05-window-functions)                           | 1 / 6      |
 | [`06-date-time-logic`](#06-date-time-logic)                             | 1 / 5      |
-| [`07-strings-set-operations`](#07-strings-set-operations)               | 0 / 10     |
+| [`07-strings-set-operations`](#07-strings-set-operations)               | 1 / 10     |
 | [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 0 / 2      |
 | [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5      |
-| **Total**                                                               | **8 / 77** |
+| **Total**                                                               | **9 / 77** |
 
 ### 01-filtering-nulls-conditional
 
@@ -153,18 +153,18 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 
 ### 07-strings-set-operations
 
-|    # | Problem (LeetCode)                                                                                                         | Difficulty | Solution                                              |
-| ---: | :------------------------------------------------------------------------------------------------------------------------- | :--------- | :---------------------------------------------------- |
-|  602 | [Friend Requests II: Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | Medium     | ⬜ `0602-friend-requests-ii-who-has-the-most-friends` |
-| 1484 | [Group Sold Products By The Date](https://leetcode.com/problems/group-sold-products-by-the-date/)                          | Easy       | ⬜ `1484-group-sold-products-by-the-date`             |
-| 1517 | [Find Users With Valid E-Mails](https://leetcode.com/problems/find-users-with-valid-e-mails/)                              | Easy       | ⬜ `1517-find-users-with-valid-e-mails`               |
-| 1527 | [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/)                                      | Easy       | ⬜ `1527-patients-with-a-condition`                   |
-| 1667 | [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/)                                                | Easy       | ⬜ `1667-fix-names-in-a-table`                        |
-| 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/)                                                            | Easy       | ⬜ `1683-invalid-tweets`                              |
-| 1789 | [Primary Department for Each Employee](https://leetcode.com/problems/primary-department-for-each-employee/)                | Easy       | ⬜ `1789-primary-department-for-each-employee`        |
-| 1795 | [Rearrange Products Table](https://leetcode.com/problems/rearrange-products-table/)                                        | Easy       | ⬜ `1795-rearrange-products-table`                    |
-| 1907 | [Count Salary Categories](https://leetcode.com/problems/count-salary-categories/)                                          | Medium     | ⬜ `1907-count-salary-categories`                     |
-| 1965 | [Employees With Missing Information](https://leetcode.com/problems/employees-with-missing-information/)                    | Easy       | ⬜ `1965-employees-with-missing-information`          |
+|    # | Problem (LeetCode)                                                                                                         | Difficulty | Solution                                                                     |
+| ---: | :------------------------------------------------------------------------------------------------------------------------- | :--------- | :--------------------------------------------------------------------------- |
+|  602 | [Friend Requests II: Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | Medium     | ⬜ `0602-friend-requests-ii-who-has-the-most-friends`                        |
+| 1484 | [Group Sold Products By The Date](https://leetcode.com/problems/group-sold-products-by-the-date/)                          | Easy       | [✅ Open](./07-strings-set-operations/1484-group-sold-products-by-the-date/) |
+| 1517 | [Find Users With Valid E-Mails](https://leetcode.com/problems/find-users-with-valid-e-mails/)                              | Easy       | ⬜ `1517-find-users-with-valid-e-mails`                                      |
+| 1527 | [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/)                                      | Easy       | ⬜ `1527-patients-with-a-condition`                                          |
+| 1667 | [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/)                                                | Easy       | ⬜ `1667-fix-names-in-a-table`                                               |
+| 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/)                                                            | Easy       | ⬜ `1683-invalid-tweets`                                                     |
+| 1789 | [Primary Department for Each Employee](https://leetcode.com/problems/primary-department-for-each-employee/)                | Easy       | ⬜ `1789-primary-department-for-each-employee`                               |
+| 1795 | [Rearrange Products Table](https://leetcode.com/problems/rearrange-products-table/)                                        | Easy       | ⬜ `1795-rearrange-products-table`                                           |
+| 1907 | [Count Salary Categories](https://leetcode.com/problems/count-salary-categories/)                                          | Medium     | ⬜ `1907-count-salary-categories`                                            |
+| 1965 | [Employees With Missing Information](https://leetcode.com/problems/employees-with-missing-information/)                    | Easy       | ⬜ `1965-employees-with-missing-information`                                 |
 
 [⬆ Back to index](#problem-index)
 
