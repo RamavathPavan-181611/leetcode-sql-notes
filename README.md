@@ -51,17 +51,17 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 
 ### 01-filtering-nulls-conditional
 
-|    # | Problem (LeetCode)                                                                                | Difficulty | Solution                                                               |
-| ---: | :------------------------------------------------------------------------------------------------ | :--------- | :--------------------------------------------------------------------- |
-|  584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/)                     | Easy       | [✅ Open](./01-filtering-nulls-conditional/584-find-customer-referee/) |
-|  595 | [Big Countries](https://leetcode.com/problems/big-countries/)                                     | Easy       | [✅ Open](./01-filtering-nulls-conditional/595-big-countries/)         |
-|  608 | [Tree Node](https://leetcode.com/problems/tree-node/)                                             | Medium     | [✅ Open](./01-filtering-nulls-conditional/608-tree-node/)             |
-|  610 | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/)                           | Easy       | ⬜ `0610-triangle-judgement`                                           |
-|  620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/)                             | Easy       | ⬜ `0620-not-boring-movies`                                            |
-|  626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/)                                   | Medium     | ⬜ `0626-exchange-seats`                                               |
-| 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/)                                 | Easy       | ⬜ `1148-article-views-i`                                              |
-| 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy       | ⬜ `1757-recyclable-and-low-fat-products`                              |
-| 1873 | [Calculate Special Bonus](https://leetcode.com/problems/calculate-special-bonus/)                 | Easy       | ⬜ `1873-calculate-special-bonus`                                      |
+|    # | Problem (LeetCode)                                                                                | Difficulty | Solution                                                                   |
+| ---: | :------------------------------------------------------------------------------------------------ | :--------- | :------------------------------------------------------------------------- |
+|  584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/)                     | Easy       | [✅ Open](./01-filtering-nulls-conditional/584-find-customer-referee_fix/) |
+|  595 | [Big Countries](https://leetcode.com/problems/big-countries/)                                     | Easy       | [✅ Open](./01-filtering-nulls-conditional/595-big-countries_fix/)         |
+|  608 | [Tree Node](https://leetcode.com/problems/tree-node/)                                             | Medium     | [✅ Open](./01-filtering-nulls-conditional/608-tree-node_fix/)             |
+|  610 | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/)                           | Easy       | ⬜ `0610-triangle-judgement`                                               |
+|  620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/)                             | Easy       | ⬜ `0620-not-boring-movies`                                                |
+|  626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/)                                   | Medium     | ⬜ `0626-exchange-seats`                                                   |
+| 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/)                                 | Easy       | ⬜ `1148-article-views-i`                                                  |
+| 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy       | ⬜ `1757-recyclable-and-low-fat-products`                                  |
+| 1873 | [Calculate Special Bonus](https://leetcode.com/problems/calculate-special-bonus/)                 | Easy       | ⬜ `1873-calculate-special-bonus`                                          |
 
 [⬆ Back to index](#problem-index)
 
