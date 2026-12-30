@@ -39,7 +39,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | Bucket                                                                  | Solved      |
 | :---------------------------------------------------------------------- | :---------- |
 | [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 4 / 9       |
-| [`02-joins-self-joins`](#02-joins-self-joins)                           | 1 / 12      |
+| [`02-joins-self-joins`](#02-joins-self-joins)                           | 2 / 12      |
 | [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 1 / 20      |
 | [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8       |
 | [`05-window-functions`](#05-window-functions)                           | 1 / 6       |
@@ -47,7 +47,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | [`07-strings-set-operations`](#07-strings-set-operations)               | 1 / 10      |
 | [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 2 / 2       |
 | [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5       |
-| **Total**                                                               | **12 / 77** |
+| **Total**                                                               | **13 / 77** |
 
 ### 01-filtering-nulls-conditional
 
@@ -67,20 +67,20 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 
 ### 02-joins-self-joins
 
-|    # | Problem (LeetCode)                                                                                                                              | Difficulty | Solution                                                         |
-| ---: | :---------------------------------------------------------------------------------------------------------------------------------------------- | :--------- | :--------------------------------------------------------------- |
-|  175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/)                                                                         | Easy       | [✅ Open](./02-joins-self-joins/175-combine-two-tables/)         |
-|  181 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/)                         | Easy       | ⬜ `0181-employees-earning-more-than-their-managers`             |
-|  183 | [Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order/)                                                           | Easy       | ⬜ `0183-customers-who-never-order`                              |
-|  577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/)                                                                                 | Easy       | ⬜ `0577-employee-bonus`                                         |
-| 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/)                                                             | Easy       | ⬜ `1068-product-sales-analysis-i`                               |
-| 1158 | [Market Analysis I](https://leetcode.com/problems/market-analysis-i/)                                                                           | Medium     | ⬜ `1158-market-analysis-i`                                      |
-| 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/)                                                           | Easy       | ⬜ `1280-students-and-examinations`                              |
-| 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/)                 | Easy       | ⬜ `1378-replace-employee-id-with-the-unique-identifier`         |
-| 1407 | [Top Travellers](https://leetcode.com/problems/top-travellers/)                                                                                 | Easy       | ⬜ `1407-top-travellers`                                         |
-| 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy       | ⬜ `1581-customer-who-visited-but-did-not-make-any-transactions` |
-| 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/)                                       | Easy       | ⬜ `1661-average-time-of-process-per-machine`                    |
-| 1731 | [The Number of Employees Which Report to Each Employee](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/)   | Easy       | ⬜ `1731-the-number-of-employees-which-report-to-each-employee`  |
+|    # | Problem (LeetCode)                                                                                                                              | Difficulty | Solution                                                                         |
+| ---: | :---------------------------------------------------------------------------------------------------------------------------------------------- | :--------- | :------------------------------------------------------------------------------- |
+|  175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/)                                                                         | Easy       | [✅ Open](./02-joins-self-joins/175-combine-two-tables/)                         |
+|  181 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/)                         | Easy       | [✅ Open](./02-joins-self-joins/181-employees-earning-more-than-their-managers/) |
+|  183 | [Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order/)                                                           | Easy       | ⬜ `0183-customers-who-never-order`                                              |
+|  577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/)                                                                                 | Easy       | ⬜ `0577-employee-bonus`                                                         |
+| 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/)                                                             | Easy       | ⬜ `1068-product-sales-analysis-i`                                               |
+| 1158 | [Market Analysis I](https://leetcode.com/problems/market-analysis-i/)                                                                           | Medium     | ⬜ `1158-market-analysis-i`                                                      |
+| 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/)                                                           | Easy       | ⬜ `1280-students-and-examinations`                                              |
+| 1378 | [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/)                 | Easy       | ⬜ `1378-replace-employee-id-with-the-unique-identifier`                         |
+| 1407 | [Top Travellers](https://leetcode.com/problems/top-travellers/)                                                                                 | Easy       | ⬜ `1407-top-travellers`                                                         |
+| 1581 | [Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy       | ⬜ `1581-customer-who-visited-but-did-not-make-any-transactions`                 |
+| 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/)                                       | Easy       | ⬜ `1661-average-time-of-process-per-machine`                                    |
+| 1731 | [The Number of Employees Which Report to Each Employee](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/)   | Easy       | ⬜ `1731-the-number-of-employees-which-report-to-each-employee`                  |
 
 [⬆ Back to index](#problem-index)
 
