@@ -45,9 +45,9 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | [`05-window-functions`](#05-window-functions)                           | 1 / 6       |
 | [`06-date-time-logic`](#06-date-time-logic)                             | 1 / 5       |
 | [`07-strings-set-operations`](#07-strings-set-operations)               | 1 / 10      |
-| [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 1 / 2       |
+| [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 2 / 2       |
 | [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5       |
-| **Total**                                                               | **10 / 77** |
+| **Total**                                                               | **11 / 77** |
 
 ### 01-filtering-nulls-conditional
 
@@ -173,7 +173,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 |   # | Problem (LeetCode)                                                                | Difficulty | Solution                                                      |
 | --: | :-------------------------------------------------------------------------------- | :--------- | :------------------------------------------------------------ |
 | 196 | [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy       | [✅ Open](./08-dml-data-hygiene/196-delete-duplicate-emails/) |
-| 627 | [Swap Sex of Employees](https://leetcode.com/problems/swap-sex-of-employees/)     | Easy       | ⬜ `0627-swap-sex-of-employees`                               |
+| 627 | [Swap Sex of Employees](https://leetcode.com/problems/swap-sex-of-employees/)     | Easy       | [✅ Open](./08-dml-data-hygiene/627-swap-sex-of-employees/)   |
 
 [⬆ Back to index](#problem-index)
 
