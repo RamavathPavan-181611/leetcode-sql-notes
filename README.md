@@ -38,7 +38,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 
 | Bucket                                                                  | Solved      |
 | :---------------------------------------------------------------------- | :---------- |
-| [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 3 / 9       |
+| [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 4 / 9       |
 | [`02-joins-self-joins`](#02-joins-self-joins)                           | 1 / 12      |
 | [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 1 / 20      |
 | [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8       |
@@ -47,7 +47,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | [`07-strings-set-operations`](#07-strings-set-operations)               | 1 / 10      |
 | [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 2 / 2       |
 | [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5       |
-| **Total**                                                               | **11 / 77** |
+| **Total**                                                               | **12 / 77** |
 
 ### 01-filtering-nulls-conditional
 
@@ -56,7 +56,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 |  584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/)                     | Easy       | [✅ Open](./01-filtering-nulls-conditional/584-find-customer-referee_fix/) |
 |  595 | [Big Countries](https://leetcode.com/problems/big-countries/)                                     | Easy       | [✅ Open](./01-filtering-nulls-conditional/595-big-countries_fix/)         |
 |  608 | [Tree Node](https://leetcode.com/problems/tree-node/)                                             | Medium     | [✅ Open](./01-filtering-nulls-conditional/608-tree-node_fix/)             |
-|  610 | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/)                           | Easy       | ⬜ `0610-triangle-judgement`                                               |
+|  610 | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/)                           | Easy       | [✅ Open](./01-filtering-nulls-conditional/610-triangle-judgement/)        |
 |  620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/)                             | Easy       | ⬜ `0620-not-boring-movies`                                                |
 |  626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/)                                   | Medium     | ⬜ `0626-exchange-seats`                                                   |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/)                                 | Easy       | ⬜ `1148-article-views-i`                                                  |
