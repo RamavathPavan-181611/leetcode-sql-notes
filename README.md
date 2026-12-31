@@ -40,14 +40,14 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | :---------------------------------------------------------------------- | :---------- |
 | [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 4 / 9       |
 | [`02-joins-self-joins`](#02-joins-self-joins)                           | 2 / 12      |
-| [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 1 / 20      |
+| [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 2 / 20      |
 | [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8       |
 | [`05-window-functions`](#05-window-functions)                           | 1 / 6       |
 | [`06-date-time-logic`](#06-date-time-logic)                             | 1 / 5       |
 | [`07-strings-set-operations`](#07-strings-set-operations)               | 1 / 10      |
 | [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 2 / 2       |
 | [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5       |
-| **Total**                                                               | **13 / 77** |
+| **Total**                                                               | **14 / 77** |
 
 ### 01-filtering-nulls-conditional
 
@@ -86,28 +86,28 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 
 ### 03-grouping-aggregation-pivoting
 
-|    # | Problem (LeetCode)                                                                                                                                  | Difficulty | Solution                                                            |
-| ---: | :-------------------------------------------------------------------------------------------------------------------------------------------------- | :--------- | :------------------------------------------------------------------ |
-|  182 | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/)                                                                                 | Easy       | [✅ Open](./03-grouping-aggregation-pivoting/182-duplicate-emails/) |
-|  511 | [Game Play Analysis I](https://leetcode.com/problems/game-play-analysis-i/)                                                                         | Easy       | ⬜ `0511-game-play-analysis-i`                                      |
-|  570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/)                                   | Medium     | ⬜ `0570-managers-with-at-least-5-direct-reports`                   |
-|  586 | [Customer Placing the Largest Number of Orders](https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/)                       | Easy       | ⬜ `0586-customer-placing-the-largest-number-of-orders`             |
-|  596 | [Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/)                                                 | Easy       | ⬜ `0596-classes-with-at-least-5-students`                          |
-| 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/)                                               | Medium     | ⬜ `1045-customers-who-bought-all-products`                         |
-| 1050 | [Actors and Directors Who Cooperated At Least Three Times](https://leetcode.com/problems/actors-and-directors-who-cooperated-at-least-three-times/) | Easy       | ⬜ `1050-actors-and-directors-who-cooperated-at-least-three-times`  |
-| 1075 | [Project Employees I](https://leetcode.com/problems/project-employees-i/)                                                                           | Easy       | ⬜ `1075-project-employees-i`                                       |
-| 1084 | [Sales Analysis III](https://leetcode.com/problems/sales-analysis-iii/)                                                                             | Easy       | ⬜ `1084-sales-analysis-iii`                                        |
-| 1179 | [Reformat Department Table](https://leetcode.com/problems/reformat-department-table/)                                                               | Easy       | ⬜ `1179-reformat-department-table`                                 |
-| 1211 | [Queries Quality and Percentage](https://leetcode.com/problems/queries-quality-and-percentage/)                                                     | Easy       | ⬜ `1211-queries-quality-and-percentage`                            |
-| 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/)                                                                       | Easy       | ⬜ `1251-average-selling-price`                                     |
-| 1393 | [Capital Gain/Loss](https://leetcode.com/problems/capital-gainloss/)                                                                                | Medium     | ⬜ `1393-capital-gainloss`                                          |
-| 1587 | [Bank Account Summary II](https://leetcode.com/problems/bank-account-summary-ii/)                                                                   | Easy       | ⬜ `1587-bank-account-summary-ii`                                   |
-| 1633 | [Percentage of Users Attended a Contest](https://leetcode.com/problems/percentage-of-users-attended-a-contest/)                                     | Easy       | ⬜ `1633-percentage-of-users-attended-a-contest`                    |
-| 1693 | [Daily Leads and Partners](https://leetcode.com/problems/daily-leads-and-partners/)                                                                 | Easy       | ⬜ `1693-daily-leads-and-partners`                                  |
-| 1729 | [Find Followers Count](https://leetcode.com/problems/find-followers-count/)                                                                         | Easy       | ⬜ `1729-find-followers-count`                                      |
-| 1741 | [Find Total Time Spent by Each Employee](https://leetcode.com/problems/find-total-time-spent-by-each-employee/)                                     | Easy       | ⬜ `1741-find-total-time-spent-by-each-employee`                    |
-| 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/)                                                                               | Medium     | ⬜ `1934-confirmation-rate`                                         |
-| 2356 | [Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/)                 | Easy       | ⬜ `2356-number-of-unique-subjects-taught-by-each-teacher`          |
+|    # | Problem (LeetCode)                                                                                                                                  | Difficulty | Solution                                                                |
+| ---: | :-------------------------------------------------------------------------------------------------------------------------------------------------- | :--------- | :---------------------------------------------------------------------- |
+|  182 | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/)                                                                                 | Easy       | [✅ Open](./03-grouping-aggregation-pivoting/182-duplicate-emails/)     |
+|  511 | [Game Play Analysis I](https://leetcode.com/problems/game-play-analysis-i/)                                                                         | Easy       | [✅ Open](./03-grouping-aggregation-pivoting/511-game-play-analysis-i/) |
+|  570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/)                                   | Medium     | ⬜ `0570-managers-with-at-least-5-direct-reports`                       |
+|  586 | [Customer Placing the Largest Number of Orders](https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/)                       | Easy       | ⬜ `0586-customer-placing-the-largest-number-of-orders`                 |
+|  596 | [Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/)                                                 | Easy       | ⬜ `0596-classes-with-at-least-5-students`                              |
+| 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/)                                               | Medium     | ⬜ `1045-customers-who-bought-all-products`                             |
+| 1050 | [Actors and Directors Who Cooperated At Least Three Times](https://leetcode.com/problems/actors-and-directors-who-cooperated-at-least-three-times/) | Easy       | ⬜ `1050-actors-and-directors-who-cooperated-at-least-three-times`      |
+| 1075 | [Project Employees I](https://leetcode.com/problems/project-employees-i/)                                                                           | Easy       | ⬜ `1075-project-employees-i`                                           |
+| 1084 | [Sales Analysis III](https://leetcode.com/problems/sales-analysis-iii/)                                                                             | Easy       | ⬜ `1084-sales-analysis-iii`                                            |
+| 1179 | [Reformat Department Table](https://leetcode.com/problems/reformat-department-table/)                                                               | Easy       | ⬜ `1179-reformat-department-table`                                     |
+| 1211 | [Queries Quality and Percentage](https://leetcode.com/problems/queries-quality-and-percentage/)                                                     | Easy       | ⬜ `1211-queries-quality-and-percentage`                                |
+| 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/)                                                                       | Easy       | ⬜ `1251-average-selling-price`                                         |
+| 1393 | [Capital Gain/Loss](https://leetcode.com/problems/capital-gainloss/)                                                                                | Medium     | ⬜ `1393-capital-gainloss`                                              |
+| 1587 | [Bank Account Summary II](https://leetcode.com/problems/bank-account-summary-ii/)                                                                   | Easy       | ⬜ `1587-bank-account-summary-ii`                                       |
+| 1633 | [Percentage of Users Attended a Contest](https://leetcode.com/problems/percentage-of-users-attended-a-contest/)                                     | Easy       | ⬜ `1633-percentage-of-users-attended-a-contest`                        |
+| 1693 | [Daily Leads and Partners](https://leetcode.com/problems/daily-leads-and-partners/)                                                                 | Easy       | ⬜ `1693-daily-leads-and-partners`                                      |
+| 1729 | [Find Followers Count](https://leetcode.com/problems/find-followers-count/)                                                                         | Easy       | ⬜ `1729-find-followers-count`                                          |
+| 1741 | [Find Total Time Spent by Each Employee](https://leetcode.com/problems/find-total-time-spent-by-each-employee/)                                     | Easy       | ⬜ `1741-find-total-time-spent-by-each-employee`                        |
+| 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/)                                                                               | Medium     | ⬜ `1934-confirmation-rate`                                             |
+| 2356 | [Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/)                 | Easy       | ⬜ `2356-number-of-unique-subjects-taught-by-each-teacher`              |
 
 [⬆ Back to index](#problem-index)
 
