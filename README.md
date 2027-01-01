@@ -39,7 +39,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | Bucket                                                                  | Solved      |
 | :---------------------------------------------------------------------- | :---------- |
 | [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 4 / 9       |
-| [`02-joins-self-joins`](#02-joins-self-joins)                           | 3 / 12      |
+| [`02-joins-self-joins`](#02-joins-self-joins)                           | 4 / 12      |
 | [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 3 / 20      |
 | [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8       |
 | [`05-window-functions`](#05-window-functions)                           | 1 / 6       |
@@ -47,7 +47,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | [`07-strings-set-operations`](#07-strings-set-operations)               | 1 / 10      |
 | [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 2 / 2       |
 | [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5       |
-| **Total**                                                               | **16 / 77** |
+| **Total**                                                               | **17 / 77** |
 
 ### 01-filtering-nulls-conditional
 
@@ -72,7 +72,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 |  175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/)                                                                         | Easy       | [✅ Open](./02-joins-self-joins/175-combine-two-tables/)                         |
 |  181 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/)                         | Easy       | [✅ Open](./02-joins-self-joins/181-employees-earning-more-than-their-managers/) |
 |  183 | [Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order/)                                                           | Easy       | [✅ Open](./02-joins-self-joins/183-customers-who-never-order/)                  |
-|  577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/)                                                                                 | Easy       | ⬜ `0577-employee-bonus`                                                         |
+|  577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/)                                                                                 | Easy       | [✅ Open](./02-joins-self-joins/577-employee-bonus/)                             |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/)                                                             | Easy       | ⬜ `1068-product-sales-analysis-i`                                               |
 | 1158 | [Market Analysis I](https://leetcode.com/problems/market-analysis-i/)                                                                           | Medium     | ⬜ `1158-market-analysis-i`                                                      |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/)                                                           | Easy       | ⬜ `1280-students-and-examinations`                                              |
