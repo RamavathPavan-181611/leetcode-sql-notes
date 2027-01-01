@@ -41,13 +41,13 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 | [`01-filtering-nulls-conditional`](#01-filtering-nulls-conditional)     | 4 / 9       |
 | [`02-joins-self-joins`](#02-joins-self-joins)                           | 4 / 12      |
 | [`03-grouping-aggregation-pivoting`](#03-grouping-aggregation-pivoting) | 4 / 20      |
-| [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 1 / 8       |
+| [`04-ctes-subqueries`](#04-ctes-subqueries)                             | 2 / 8       |
 | [`05-window-functions`](#05-window-functions)                           | 1 / 6       |
 | [`06-date-time-logic`](#06-date-time-logic)                             | 1 / 5       |
 | [`07-strings-set-operations`](#07-strings-set-operations)               | 1 / 10      |
 | [`08-dml-data-hygiene`](#08-dml-data-hygiene)                           | 2 / 2       |
 | [`09-advanced-multi-stage`](#09-advanced-multi-stage)                   | 0 / 5       |
-| **Total**                                                               | **18 / 77** |
+| **Total**                                                               | **19 / 77** |
 
 ### 01-filtering-nulls-conditional
 
@@ -116,7 +116,7 @@ Source: [LeetCode problem list](https://leetcode.com/problem-list/m8baczxh/) (77
 |    # | Problem (LeetCode)                                                                                                  | Difficulty | Solution                                                   |
 | ---: | :------------------------------------------------------------------------------------------------------------------ | :--------- | :--------------------------------------------------------- |
 |  176 | [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/)                                       | Medium     | [✅ Open](./04-ctes-subqueries/176-second-highest-salary/) |
-|  177 | [Nth Highest Salary](https://leetcode.com/problems/nth-highest-salary/)                                             | Medium     | ⬜ `0177-nth-highest-salary`                               |
+|  177 | [Nth Highest Salary](https://leetcode.com/problems/nth-highest-salary/)                                             | Medium     | [✅ Open](./04-ctes-subqueries/177-nth-highest-salary/)    |
 |  607 | [Sales Person](https://leetcode.com/problems/sales-person/)                                                         | Easy       | ⬜ `0607-sales-person`                                     |
 |  619 | [Biggest Single Number](https://leetcode.com/problems/biggest-single-number/)                                       | Easy       | ⬜ `0619-biggest-single-number`                            |
 | 1070 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/)                             | Medium     | ⬜ `1070-product-sales-analysis-iii`                       |
